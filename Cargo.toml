@@ -1,0 +1,19 @@
+# Cargo.toml
+[package]
+name = "webrtc"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+actix-web = { version = "4.4", features = ["rustls-0_23"] }
+actix-ws = "0.3"
+tokio = { version = "1.0", features = ["full"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+uuid = { version = "1.6", features = ["v4"] }
+log = "0.4"
+env_logger = "0.11.8"
+actix-cors = "0.7"
+futures-util = "0.3.31"
+# rustls = "0.23"
+# rustls-pemfile = "2"
